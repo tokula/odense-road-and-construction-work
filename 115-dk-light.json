@@ -290,158 +290,6 @@
       }
     },
     {
-      "id": 15696,
-      "name": "Munkerisvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.426860528327,
-            55.386894272816
-          ],
-          [
-            10.422666192317,
-            55.385184778683
-          ],
-          [
-            10.418547391891,
-            55.383556271757
-          ],
-          [
-            10.417189121508,
-            55.383044302249
-          ],
-          [
-            10.416511058938,
-            55.382837988779
-          ],
-          [
-            10.415489137304,
-            55.382589923612
-          ],
-          [
-            10.413876056409,
-            55.382295839413
-          ],
-          [
-            10.412817120814,
-            55.38215443446
-          ],
-          [
-            10.411838650834,
-            55.382054475505
-          ],
-          [
-            10.40796232217,
-            55.381984077387
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense M",
-        "postal": 5230
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "07/27/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15696,
-      "name": "Munkerisvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.418414898992,
-          55.383528235646
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense M",
-        "postal": 5230
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "07/27/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
       "id": 15753,
       "name": "Volderslevvej - Vejarbejde",
       "tags": [
@@ -460,8 +308,8 @@
         "type": "LineString",
         "coordinates": [
           [
-            10.38138246831,
-            55.34050165755
+            10.3813824683098,
+            55.3405016575496
           ],
           [
             10.38126,
@@ -572,7 +420,7 @@
             55.351922
           ],
           [
-            10.376876628509,
+            10.3768766285095,
             55.352006312744
           ]
         ],
@@ -1056,1140 +904,6 @@
           "tags": [
             115,
             53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15761,
-      "name": "Vejarbejde - Møllevej/Ådalsvej",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.348083312486,
-            55.346794648834
-          ],
-          [
-            10.348563194275,
-            55.346814169761
-          ],
-          [
-            10.349975109493,
-            55.346528665424
-          ],
-          [
-            10.351196050578,
-            55.346010726046
-          ],
-          [
-            10.351459980011,
-            55.345819776164
-          ],
-          [
-            10.351812958979,
-            55.34534148229
-          ],
-          [
-            10.351773642252,
-            55.345299387539
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Cyklister og fodgængere",
-          "option_id": 141,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15761,
-      "name": "Vejarbejde - Møllevej/Ådalsvej",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.350310462379,
-          55.346387132811
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Cyklister og fodgængere",
-          "option_id": 141,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15761,
-      "name": "Vejarbejde - Møllevej/Ådalsvej",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.351790942069,
-          55.345304267677
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l3.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Cyklister og fodgængere",
-          "option_id": 141,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15761,
-      "name": "Vejarbejde - Møllevej/Ådalsvej",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.348078481557,
-          55.346772686075
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l6.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Cyklister og fodgængere",
-          "option_id": 141,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "12/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15762,
-      "name": "Jernbanegade - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [
-          [
-            [
-              10.384869285177,
-              55.397312972656
-            ],
-            [
-              10.385207533836,
-              55.397372071898
-            ],
-            [
-              10.38530355705,
-              55.396975434636
-            ],
-            [
-              10.385352373123,
-              55.396859671863
-            ],
-            [
-              10.385213612721,
-              55.396825552323
-            ],
-            [
-              10.385147452289,
-              55.396933394501
-            ],
-            [
-              10.385116871599,
-              55.397107038396
-            ],
-            [
-              10.385084694179,
-              55.397228893175
-            ],
-            [
-              10.384869285177,
-              55.397312972656
-            ]
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "11/30/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15762,
-      "name": "Jernbanegade - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.385197877622,
-          55.397073528127
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "11/30/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15762,
-      "name": "Jernbanegade - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.385282228569,
-          55.396851751268
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l8.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "11/30/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15762,
-      "name": "Jernbanegade - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.385132431984,
-          55.397350442785
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l8.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "10/19/2026 00:00:00",
-            "to": "11/30/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15763,
-      "name": "Enghavevej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.389706134993,
-          55.385924959182
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "10/30/2026 00:00:00",
-            "to": "11/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/02/2026 00:00:00",
-            "to": "11/13/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15763,
-      "name": "Enghavevej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.389265844781,
-            55.385922521407
-          ],
-          [
-            10.390224886829,
-            55.38593013945
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "10/30/2026 00:00:00",
-            "to": "11/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/02/2026 00:00:00",
-            "to": "11/13/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15763,
-      "name": "Enghavevej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.389259278709,
-          55.385925873362
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l5.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "10/30/2026 00:00:00",
-            "to": "11/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/02/2026 00:00:00",
-            "to": "11/13/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15763,
-      "name": "Enghavevej - Vejarbejde",
-      "tags": [
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.390237610988,
-          55.385932577155
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "l5.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115
-          ]
-        },
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "10/30/2026 00:00:00",
-            "to": "11/01/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/02/2026 00:00:00",
-            "to": "11/13/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53
-          ]
-        }
-      }
-    },
-    {
-      "id": 15765,
-      "name": "Roersvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.370775208698,
-            55.393235211656
-          ],
-          [
-            10.371239126252,
-            55.393306503792
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/12/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15765,
-      "name": "Roersvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.371008494996,
-          55.393270248375
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/12/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15765,
-      "name": "Roersvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.37068282856,
-          55.393216931547
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vl4.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/12/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15765,
-      "name": "Roersvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.369784964088,
-          55.392866867259
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "hf1.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/12/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15765,
-      "name": "Roersvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 53,
-          "name": "Vejlukning"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.369943665912,
-          55.393315948594
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf5.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/12/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            53,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            53,
-            115,
-            16
           ]
         }
       }
@@ -2988,1122 +1702,6 @@
       }
     },
     {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.409988462925,
-          55.391207599072
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.409686982566,
-          55.391047335626
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf2.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.410269558233,
-          55.391058913584
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf8.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.409659087527,
-          55.391347448294
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vl7.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.410334387518,
-          55.39136664338
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf6.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.406147056249,
-            55.387586886796
-          ],
-          [
-            10.406071364814,
-            55.387657579462
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.412462184081,
-            55.392268186225
-          ],
-          [
-            10.412598921889,
-            55.392316934148
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.412980198926,
-            55.392465310144
-          ],
-          [
-            10.41318252393,
-            55.392550009325
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.413928153298,
-            55.392850720104
-          ],
-          [
-            10.41378337209,
-            55.392795879426
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.413974383961,
-          55.392942121063
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "hf4.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "LineString",
-        "coordinates": [
-          [
-            10.409376863678,
-            55.390850508971
-          ],
-          [
-            10.409151648465,
-            55.390699689295
-          ]
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.409486033408,
-          55.39081516545
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf8.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.412940690898,
-          55.392473231595
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf6.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
-      "id": 15770,
-      "name": "Rødegårdsvej/Østerbæksvej - Vejarbejde",
-      "tags": [
-        {
-          "id": 16,
-          "name": "Indkørselsforbud"
-        },
-        {
-          "id": 50,
-          "name": "Svingrestriktion"
-        },
-        {
-          "id": 115,
-          "name": "Vejarbejde",
-          "primary": true
-        }
-      ],
-      "type": "Feature",
-      "geometry": {
-        "type": "Point",
-        "coordinates": [
-          10.412743091583,
-          55.392111278184
-        ],
-        "crs": {
-          "type": "EPSG",
-          "properties": {
-            "code": 4326
-          }
-        },
-        "postalName": "Odense C",
-        "icon": "vf8.png",
-        "postal": 5000
-      },
-      "properties": {
-        "prop89": {
-          "id": 89,
-          "name": "Dato forvarsling",
-          "type": "date",
-          "value": {
-            "from": "11/05/2026 00:00:00",
-            "to": "11/08/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop90": {
-          "id": 90,
-          "name": "Dato aktivt",
-          "type": "date",
-          "value": {
-            "from": "11/09/2026 00:00:00",
-            "to": "11/27/2026 23:59:59"
-          },
-          "tags": [
-            115,
-            50,
-            16
-          ]
-        },
-        "prop51": {
-          "id": 51,
-          "name": "Trafikanttype",
-          "type": "select",
-          "value": "Bilister",
-          "option_id": 60,
-          "tags": [
-            50,
-            115,
-            16
-          ]
-        }
-      }
-    },
-    {
       "id": 15771,
       "name": "Rosenvej - Vejarbejde",
       "tags": [
@@ -4312,6 +1910,739 @@
           "value": {
             "from": "11/09/2026 00:00:00",
             "to": "12/04/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15772,
+      "name": "Ørbækvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.510628700322,
+          55.334404728961
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/13/2026 00:00:00",
+            "to": "11/15/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/16/2026 00:00:00",
+            "to": "12/16/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        }
+      }
+    },
+    {
+      "id": 15772,
+      "name": "Ørbækvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.510434508324,
+            55.334431884699
+          ],
+          [
+            10.510820849277,
+            55.334380014341
+          ]
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/13/2026 00:00:00",
+            "to": "11/15/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/16/2026 00:00:00",
+            "to": "12/16/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        }
+      }
+    },
+    {
+      "id": 15774,
+      "name": "Slotsvænget - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.382309148843,
+          55.399173644711
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/17/2026 00:00:00",
+            "to": "11/22/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/23/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15774,
+      "name": "Slotsvænget - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.382038322221,
+          55.399082258158
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "icon": "l4.png",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/17/2026 00:00:00",
+            "to": "11/22/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/23/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15774,
+      "name": "Slotsvænget - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.382260713074,
+            55.39915201656
+          ],
+          [
+            10.382394785659,
+            55.399199232889
+          ]
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/17/2026 00:00:00",
+            "to": "11/22/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/23/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15776,
+      "name": "Ørbækvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.449154257794,
+          55.370010006702
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/17/2026 00:00:00",
+            "to": "11/23/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/24/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        }
+      }
+    },
+    {
+      "id": 15776,
+      "name": "Ørbækvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.448510709385,
+            55.37035143298
+          ],
+          [
+            10.449572564259,
+            55.369790516825
+          ]
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            115
+          ]
+        },
+        "prop89": {
+          "id": 89,
+          "name": "Dato forvarsling",
+          "type": "date",
+          "value": {
+            "from": "11/17/2026 00:00:00",
+            "to": "11/23/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/24/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115
+          ]
+        }
+      }
+    },
+    {
+      "id": 15778,
+      "name": "Fårebjergvej/Elmelundsvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.297407567632035,
+          55.38094546241297
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/30/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15778,
+      "name": "Fårebjergvej/Elmelundsvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "LineString",
+        "coordinates": [
+          [
+            10.296687662666956,
+            55.38128191806789
+          ],
+          [
+            10.297413468360903,
+            55.38094637656861
+          ],
+          [
+            10.297556162076944,
+            55.38095247190008
+          ],
+          [
+            10.297701537347166,
+            55.380955214691994
+          ],
+          [
+            10.298000335824328,
+            55.380937538489746
+          ],
+          [
+            10.298710584575021,
+            55.380871100305306
+          ]
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/30/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15778,
+      "name": "Fårebjergvej/Elmelundsvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.296680688334163,
+          55.381287098920886
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "icon": "l7.png",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/30/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
+          },
+          "tags": [
+            115,
+            53
+          ]
+        }
+      }
+    },
+    {
+      "id": 15778,
+      "name": "Fårebjergvej/Elmelundsvej - Vejarbejde",
+      "tags": [
+        {
+          "id": 53,
+          "name": "Vejlukning"
+        },
+        {
+          "id": 115,
+          "name": "Vejarbejde",
+          "primary": true
+        }
+      ],
+      "type": "Feature",
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          10.298696636891693,
+          55.38087932869738
+        ],
+        "crs": {
+          "type": "EPSG",
+          "properties": {
+            "code": 4326
+          }
+        },
+        "postalName": "Odense C",
+        "icon": "l5.png",
+        "postal": 5000
+      },
+      "properties": {
+        "prop51": {
+          "id": 51,
+          "name": "Trafikanttype",
+          "type": "select",
+          "value": "Bilister",
+          "option_id": 60,
+          "tags": [
+            53,
+            115
+          ]
+        },
+        "prop90": {
+          "id": 90,
+          "name": "Dato aktivt",
+          "type": "date",
+          "value": {
+            "from": "11/30/2026 00:00:00",
+            "to": "12/18/2026 23:59:59"
           },
           "tags": [
             115,
